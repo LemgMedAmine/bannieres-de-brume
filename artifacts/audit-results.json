@@ -1,0 +1,282 @@
+[
+  {
+    "name": "p5 local chargé avant Vehicle et sketch en dernier",
+    "pass": true
+  },
+  {
+    "name": "Tous les scripts référencés existent",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : adaptiveEnemy.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : autoLab.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : battleMap.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : camera.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : castle.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : commandMarker.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : config.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : developerPanel.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : developerSettings.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : dragon.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : dragonFireball.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : dragonHeart.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : duelAnimation.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : duelCombat.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : duelFighter.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : duelImpact.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : duelMode.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : duelRenderer.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : evolutionTrainer.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : formation.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : game.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : gameAudio.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : input.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : letterSoldier.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : levels.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : mainMenu.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : modeHelp.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : navigation.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : neuralBrain.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : obstacle.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : particle.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : projectile.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : renderer.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : scenarioEditor.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : scenarioSettings.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : simulationMode.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : simulationVector.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : sketch.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : spatialGrid.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : spriteAtlas.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : tacticalAI.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : terrainPainter.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : trainingWorker.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : unit.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : userInterface.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : vehicle.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : weather.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : weatherParticle.js",
+    "pass": true
+  },
+  {
+    "name": "Une classe par fichier et nom cohérent : weatherRenderer.js",
+    "pass": true
+  },
+  {
+    "name": "Aucune dépendance réseau pour jouer",
+    "pass": true
+  },
+  {
+    "name": "Source de référence conservée",
+    "pass": true
+  },
+  {
+    "name": "Planche générée RGBA haute résolution : commander",
+    "pass": true
+  },
+  {
+    "name": "Planche générée RGBA haute résolution : infantry",
+    "pass": true
+  },
+  {
+    "name": "Planche générée RGBA haute résolution : archer",
+    "pass": true
+  },
+  {
+    "name": "Planche générée RGBA haute résolution : mage",
+    "pass": true
+  },
+  {
+    "name": "Planche générée RGBA haute résolution : cavalry",
+    "pass": true
+  },
+  {
+    "name": "Décor ou repos généré : sprites/idle.png",
+    "pass": true
+  },
+  {
+    "name": "Décor ou repos généré : environment/materials.png",
+    "pass": true
+  },
+  {
+    "name": "Décor ou repos généré : environment/props.png",
+    "pass": true
+  },
+  {
+    "name": "Modèle de siège ou drake généré RGBA : dragons/ocean.png",
+    "pass": true
+  },
+  {
+    "name": "Modèle de siège ou drake généré RGBA : dragons/mountain.png",
+    "pass": true
+  },
+  {
+    "name": "Modèle de siège ou drake généré RGBA : dragons/cloud.png",
+    "pass": true
+  },
+  {
+    "name": "Modèle de siège ou drake généré RGBA : dragons/frost.png",
+    "pass": true
+  },
+  {
+    "name": "Modèle de siège ou drake généré RGBA : buildings/castles.png",
+    "pass": true
+  },
+  {
+    "name": "Prompts des drakes et châteaux conservés",
+    "pass": true
+  },
+  {
+    "name": "Dépendances du Worker local présentes",
+    "pass": true
+  },
+  {
+    "name": "Champion neuronal fourni : architecture et 540 poids finis",
+    "pass": true
+  },
+  {
+    "name": "Champion issu de simulations et validation séparée conservées",
+    "pass": true
+  }
+]

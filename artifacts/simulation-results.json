@@ -1,0 +1,78 @@
+[
+  {
+    "name": "Un mode Simulation IA distinct et une bataille visible",
+    "pass": true
+  },
+  {
+    "name": "Vue ensemble cadre la carte entiere",
+    "pass": true
+  },
+  {
+    "name": "Le mode montre les deux camps sans rendre IA omnisciente",
+    "pass": true
+  },
+  {
+    "name": "Les curseurs pilotent de vrais essais et le cerveau prend des decisions",
+    "pass": true
+  },
+  {
+    "name": "Le reseau affiche ses activations reelles et les ordres passent par les formations",
+    "pass": true
+  },
+  {
+    "name": "Pause fige la bataille observee",
+    "pass": true
+  },
+  {
+    "name": "Un pas effectue exactement une integration",
+    "pass": true
+  },
+  {
+    "name": "Les essais se succedent et une deuxieme generation est produite",
+    "pass": true
+  },
+  {
+    "name": "Meilleur cerveau intact dans la generation suivante et copies mutees",
+    "pass": true
+  },
+  {
+    "name": "Le meilleur mesure est sauvegarde et peut etre utilise en partie",
+    "pass": true
+  },
+  {
+    "name": "Camera et raccourcis du simulateur ne commandent pas la partie",
+    "pass": true
+  },
+  {
+    "name": "Retour a la partie avec la simulation en pause",
+    "pass": true
+  },
+  {
+    "name": "Revenir dans le mode conserve la generation et le meilleur",
+    "pass": true
+  },
+  {
+    "name": "Utiliser le meilleur lance effectivement le jeu avec les poids mesures",
+    "pass": true
+  },
+  {
+    "name": "Nouvelle serie avec un reseau aleatoire",
+    "pass": true
+  },
+  {
+    "name": "Mode simulation accessible sur mobile avec champ de bataille et boutons visibles",
+    "pass": true
+  },
+  {
+    "name": "La simulation anime effectivement les armees sur mobile",
+    "pass": true
+  },
+  {
+    "name": "La boucle anime le simulateur en laissant la partie en cours figee",
+    "pass": true
+  },
+  {
+    "name": "Aucune erreur JavaScript dans le mode simulation",
+    "pass": true
+  }
+]

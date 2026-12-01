@@ -1,0 +1,114 @@
+{
+  "license": "CC0 1.0 for AutoSprite models; MIT for Three.js",
+  "models_source": "https://www.autosprite.io/free-3d-models",
+  "files": [
+    {
+      "file": "vendor/three.module.js",
+      "source": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "sha256": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+      "bytes": 1314681
+    },
+    {
+      "file": "vendor/GLTFLoader.js",
+      "source": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js",
+      "sha256": "458b025b12213713958b07012b48aa5e84aebb562c92cfe53ea82d41bda2fd42",
+      "bytes": 110278
+    },
+    {
+      "file": "vendor/DRACOLoader.js",
+      "source": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/DRACOLoader.js",
+      "sha256": "c2d110f5b08313081fcf04bb53f468f3639a3b96331336bb4a0eba861060149e",
+      "bytes": 13711
+    },
+    {
+      "file": "vendor/draco_wasm_wrapper.js",
+      "source": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/libs/draco/gltf/draco_wasm_wrapper.js",
+      "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
+      "bytes": 58456
+    },
+    {
+      "file": "vendor/draco_decoder.wasm",
+      "source": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/libs/draco/gltf/draco_decoder.wasm",
+      "sha256": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac",
+      "bytes": 192420
+    },
+    {
+      "file": "vendor/draco_decoder.js",
+      "source": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/libs/draco/gltf/draco_decoder.js",
+      "sha256": "8625489da79a805f4f2a7d511c3e52d8b4085608a9d2a4d5f4f9de5db0aea04f",
+      "bytes": 512465
+    },
+    {
+      "file": "vendor/BufferGeometryUtils.js",
+      "source": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/utils/BufferGeometryUtils.js",
+      "sha256": "3de832095679e56578beddf70f3e90846a47ec8a886fa8eb21c973cdaef88922",
+      "bytes": 31780
+    },
+    {
+      "file": "vendor/SkeletonUtils.js",
+      "source": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/utils/SkeletonUtils.js",
+      "sha256": "cb9198ec0f435501dee55be135b3ec358b79e1479c65bf3d2f474f761cfdba7c",
+      "bytes": 8814
+    },
+    {
+      "file": "vendor/THREE-LICENSE.txt",
+      "source": "https://cdn.jsdelivr.net/npm/three@0.170.0/LICENSE",
+      "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
+      "bytes": 1081
+    },
+    {
+      "file": "vendor/DRACO-LICENSE.txt",
+      "source": "https://raw.githubusercontent.com/google/draco/1.5.7/LICENSE",
+      "sha256": "d3709b0fb4b8a94bbb1d02b8a2e484f258b0d9c5c5a01f940391f3fe662cd1a4",
+      "bytes": 13898
+    },
+    {
+      "file": "assets/models/silver-knight.glb",
+      "source": "https://pub-63ab27389d044634a73e89c1a0c6d4a6.r2.dev/free-library/3d-models/silver-knight/silver-knight.glb",
+      "sha256": "d679fccd00df868d600b4c5e2fcf8a4a46cc062dbd432be5b6a7f533eb30141f",
+      "bytes": 8045608
+    },
+    {
+      "file": "assets/models/t1-sentinel.glb",
+      "source": "https://pub-63ab27389d044634a73e89c1a0c6d4a6.r2.dev/free-library/3d-models/t1-sentinel/t1-sentinel.glb",
+      "sha256": "238512321b5af88d9a682f3a669205082d7fa508fa839c0bbbe8870b49866eff",
+      "bytes": 24319564
+    },
+    {
+      "file": "assets/models/azure-champion.glb",
+      "source": "https://pub-63ab27389d044634a73e89c1a0c6d4a6.r2.dev/free-library/3d-models/azure-champion/azure-champion.glb",
+      "sha256": "81f5094d017c2cf6b66d35521478e71d70305f520dbc7416f7f10e4c0ae5d194",
+      "bytes": 24342800
+    },
+    {
+      "file": "assets/models/silver-knight-lod.glb",
+      "source": "https://pub-63ab27389d044634a73e89c1a0c6d4a6.r2.dev/free-library/3d-models/silver-knight/preview.glb",
+      "sha256": "f88498e95cab1dde86361a3645cb16fd8ccc1fdf5793add8c3bd58e974b3efa4",
+      "bytes": 890888
+    },
+    {
+      "file": "assets/models/t1-sentinel-lod.glb",
+      "source": "https://pub-63ab27389d044634a73e89c1a0c6d4a6.r2.dev/free-library/3d-models/t1-sentinel/preview.glb",
+      "sha256": "4dae33d7bd33dc18972dcd82bbdddd7e01ca1a71b1ab73dc9714d309ea29e35b",
+      "bytes": 528608
+    },
+    {
+      "file": "assets/models/silver-knight-preview.webp",
+      "source": "https://www.autosprite.io/free-library/3d-models/silver-knight/thumb.webp",
+      "sha256": "9761fff4c376b8e3a63f35fcf73464a1773e933c38ef7d1e7d33ca1ef87a9070",
+      "bytes": 33664
+    },
+    {
+      "file": "assets/models/t1-sentinel-preview.webp",
+      "source": "https://www.autosprite.io/free-library/3d-models/t1-sentinel/thumb.webp",
+      "sha256": "89e183642b75798ad4bb16acc838621e56674be2179ea28b26576c529eefeda5",
+      "bytes": 44964
+    },
+    {
+      "file": "assets/models/azure-champion-preview.webp",
+      "source": "https://www.autosprite.io/free-library/3d-models/azure-champion/thumb.webp",
+      "sha256": "6cef853efad07059589a961ef9f6e42b5b62aaadada217ee966bd37fdb2f6189",
+      "bytes": 37232
+    }
+  ]
+}

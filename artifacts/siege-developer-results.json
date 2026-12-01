@@ -1,0 +1,126 @@
+[
+  {
+    "name": "Quatre modeles de drakes, six poses par modele et six etats de chateau charges",
+    "pass": true
+  },
+  {
+    "name": "Transparence des nouveaux atlas preservee",
+    "pass": true
+  },
+  {
+    "name": "Drake adapte a la carte ocean",
+    "pass": true
+  },
+  {
+    "name": "Drake adapte a la carte mountain",
+    "pass": true
+  },
+  {
+    "name": "Drake adapte a la carte cloud",
+    "pass": true
+  },
+  {
+    "name": "Drake adapte a la carte frost",
+    "pass": true
+  },
+  {
+    "name": "F2 ouvre le mode developpeur, plus de 80 parametres exposes",
+    "pass": true
+  },
+  {
+    "name": "Curseurs de classe : PV ratio vitesse detection et degats modifies",
+    "pass": true
+  },
+  {
+    "name": "Modificateur de camp multiplie les vrais degats",
+    "pass": true
+  },
+  {
+    "name": "Curseurs du chateau : PV ratio et defenses immediats",
+    "pass": true
+  },
+  {
+    "name": "Curseurs du dragon relies au pouvoir",
+    "pass": true
+  },
+  {
+    "name": "Commande dev recharge le pacte",
+    "pass": true
+  },
+  {
+    "name": "Pas a pas : une integration puis retour en pause",
+    "pass": true
+  },
+  {
+    "name": "Commande de soin appliquee aux unites et batiments",
+    "pass": true
+  },
+  {
+    "name": "Export JSON reel du preset",
+    "pass": true
+  },
+  {
+    "name": "Desactivation restaure les statistiques normales",
+    "pass": true
+  },
+  {
+    "name": "Reglages et mode desactive restaures apres rechargement",
+    "pass": true
+  },
+  {
+    "name": "Import JSON applique aux instances existantes",
+    "pass": true
+  },
+  {
+    "name": "Import invalide refuse sans modifier le preset",
+    "pass": true
+  },
+  {
+    "name": "Reset revient aux valeurs de reference",
+    "pass": true
+  },
+  {
+    "name": "F2 ferme la fenetre meme apres edition",
+    "pass": true
+  },
+  {
+    "name": "La perte du commandant ennemi ne termine plus la bataille",
+    "pass": true
+  },
+  {
+    "name": "Vrai clic sur le modele du chateau donne un ordre de siege",
+    "pass": true
+  },
+  {
+    "name": "Siege au clic : poursuite et degats reels sur les murailles",
+    "pass": true
+  },
+  {
+    "name": "Destruction du chateau : vraie victoire et barre de PV a zero",
+    "pass": true
+  },
+  {
+    "name": "Mort pendant le pas à pas : pause conservée et survivant sélectionné",
+    "pass": true
+  },
+  {
+    "name": "La bataille reprend et la caméra repasse en mode libre",
+    "pass": true
+  },
+  {
+    "name": "Destruction du chateau allie declenche la defaite",
+    "pass": true
+  },
+  {
+    "name": "Mode developpeur tactile : curseur fonctionnel et dialogue dans ecran",
+    "pass": true
+  },
+  {
+    "name": "Commandes de simulation et de soin visibles sur mobile",
+    "pass": true
+  },
+  {
+    "name": "Aucune erreur JavaScript sur siege, modeles et developpement",
+    "pass": true
+  }
+]

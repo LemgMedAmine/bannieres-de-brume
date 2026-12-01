@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Editeur accessible depuis la simulation avec 133 variables",
+    "pass": true
+  },
+  {
+    "name": "Niveau vierge editable sans changement des cartes de campagne",
+    "pass": true
+  },
+  {
+    "name": "Placements reels au pointeur : murs eau pont coeur chateau et rocher",
+    "pass": true
+  },
+  {
+    "name": "Annuler retire la derniere edition de carte",
+    "pass": true
+  },
+  {
+    "name": "Un element existant se deplace et accepte des coordonnees exactes",
+    "pass": true
+  },
+  {
+    "name": "Vrais curseurs Wander et champs numeriques synchronises",
+    "pass": true
+  },
+  {
+    "name": "Verification effectue un vrai placement et controle la navigation",
+    "pass": true
+  },
+  {
+    "name": "Export JSON du niveau et de tous ses coefficients",
+    "pass": true
+  },
+  {
+    "name": "Import invalide refuse sans perdre le niveau edite",
+    "pass": true
+  },
+  {
+    "name": "La simulation utilise vraiment carte effectifs PV et Wander personnalises",
+    "pass": true
+  },
+  {
+    "name": "Bibliotheque de niveaux persiste avec les parametres",
+    "pass": true
+  },
+  {
+    "name": "Entrainement de deux generations dans le niveau cree",
+    "pass": true
+  },
+  {
+    "name": "Le meilleur du niveau est conserve separement",
+    "pass": true
+  },
+  {
+    "name": "Cartes normales modificateurs campagne et cerveau standard restent intacts",
+    "pass": true
+  },
+  {
+    "name": "Une nouvelle serie peut reprendre les poids du meilleur precedent sans reutiliser ses scores",
+    "pass": true
+  },
+  {
+    "name": "Test sans mutation : un seul cerveau termine et garde exactement ses poids",
+    "pass": true
+  },
+  {
+    "name": "Worker et simulation visible acceptent les memes scenarios",
+    "pass": true
+  },
+  {
+    "name": "Niveau et cerveau retrouves apres rechargement",
+    "pass": true
+  },
+  {
+    "name": "Editeur mobile cadre dans la fenetre sans debordement",
+    "pass": true
+  },
+  {
+    "name": "Coefficients modifiables au toucher sur mobile",
+    "pass": true
+  },
+  {
+    "name": "Aucune erreur JavaScript dans creation entrainement et test personnalises",
+    "pass": true
+  }
+]

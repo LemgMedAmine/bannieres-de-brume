@@ -1,0 +1,31 @@
+{
+  "results": [
+    {
+      "name": "60 vrais soldats et au moins 48 sans panneau devant eux",
+      "pass": true
+    },
+    {
+      "name": "Trajectoires continues, prise fixe et bras du bon côté sur les trois modèles",
+      "pass": true
+    },
+    {
+      "name": "Combats et changements de duel sur 160 secondes sans dérive ni valeurs invalides",
+      "pass": true
+    },
+    {
+      "name": "Deux musiques médiévales décodées et musique de combat sélectionnée",
+      "pass": true
+    },
+    {
+      "name": "Au moins 30 soldats dans le cadrage mobile, aucun débordement",
+      "pass": true
+    }
+  ],
+  "metrics": {
+    "maxTipStep": 42.7319364887947,
+    "maxGripError": 2.864289338439558e-14,
+    "minLeftX": 26.727141527600914,
+    "maxRightX": -6.252638399168877
+  },
+  "errors": []
+}

@@ -1,0 +1,177 @@
+{
+  "version": 2,
+  "theme": "medieval acoustic / recorded weapons",
+  "generator": "scripts/prepare_medieval_audio.py",
+  "sounds": [
+    {
+      "name": "ui",
+      "file": "ui.wav",
+      "seconds": 0.28,
+      "provenance": "CC0 recorded Foley / authored medieval composition"
+    },
+    {
+      "name": "swing",
+      "file": "swing.wav",
+      "seconds": 0.5810884353741497,
+      "provenance": "CC0 recorded Foley / authored medieval composition"
+    },
+    {
+      "name": "heavy",
+      "file": "heavy.wav",
+      "seconds": 0.9331972789115647,
+      "provenance": "CC0 recorded Foley / authored medieval composition"
+    },
+    {
+      "name": "hit",
+      "file": "hit.wav",
+      "seconds": 0.9287981859410431,
+      "provenance": "CC0 recorded Foley / authored medieval composition"
+    },
+    {
+      "name": "shield",
+      "file": "shield.wav",
+      "seconds": 1.3235374149659864,
+      "provenance": "CC0 recorded Foley / authored medieval composition"
+    },
+    {
+      "name": "parry",
+      "file": "parry.wav",
+      "seconds": 1.0332879818594105,
+      "provenance": "CC0 recorded Foley / authored medieval composition"
+    },
+    {
+      "name": "bow",
+      "file": "bow.wav",
+      "seconds": 0.1458049886621315,
+      "provenance": "CC0 recorded Foley / authored medieval composition"
+    },
+    {
+      "name": "magic",
+      "file": "magic.wav",
+      "seconds": 3.2499773242630385,
+      "provenance": "CC0 recorded Foley / authored medieval composition"
+    },
+    {
+      "name": "dodge",
+      "file": "dodge.wav",
+      "seconds": 0.6609977324263039,
+      "provenance": "CC0 recorded Foley / authored medieval composition"
+    },
+    {
+      "name": "step",
+      "file": "step.wav",
+      "seconds": 0.24213151927437643,
+      "provenance": "CC0 recorded Foley / authored medieval composition"
+    },
+    {
+      "name": "fire",
+      "file": "fire.wav",
+      "seconds": 0.8750113378684807,
+      "provenance": "CC0 recorded Foley / authored medieval composition"
+    },
+    {
+      "name": "start",
+      "file": "start.wav",
+      "seconds": 0.5416326530612245,
+      "provenance": "CC0 recorded Foley / authored medieval composition"
+    },
+    {
+      "name": "victory",
+      "file": "victory.wav",
+      "seconds": 7.0,
+      "provenance": "CC0 recorded Foley / authored medieval composition"
+    },
+    {
+      "name": "defeat",
+      "file": "defeat.wav",
+      "seconds": 7.0,
+      "provenance": "CC0 recorded Foley / authored medieval composition"
+    },
+    {
+      "name": "ambience",
+      "file": "ambience.wav",
+      "seconds": 24.0,
+      "provenance": "CC0 recorded Foley / authored medieval composition"
+    },
+    {
+      "name": "music",
+      "file": "music.wav",
+      "title": "The Old Tower Inn",
+      "author": "RandomMind",
+      "loop": true
+    },
+    {
+      "name": "battleMusic",
+      "file": "battleMusic.mp3",
+      "title": "Medieval: Battle",
+      "author": "RandomMind",
+      "loop": true
+    }
+  ],
+  "sources": [
+    {
+      "name": "rpg-real.zip",
+      "author": "Kenney",
+      "page": "https://opengameart.org/content/50-rpg-sound-effects",
+      "download": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+      "license": "CC0-1.0",
+      "sha256": "3ae398ad63e293f9c450bda22d5d81c3af69c74df66fc1400f33c012c0bbc231"
+    },
+    {
+      "name": "sword.zip",
+      "author": "StarNinjas",
+      "page": "https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes",
+      "download": "https://opengameart.org/sites/default/files/sword_-_starninjas_1.zip",
+      "license": "CC0-1.0",
+      "sha256": "87a1fe1cfeee5f282fe06a7a9c25ab9ebf24b7674fe19171b7f2762dffb628c1"
+    },
+    {
+      "name": "clash.zip",
+      "author": "StarNinjas",
+      "page": "https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes",
+      "download": "https://opengameart.org/sites/default/files/sword_clash_-_starninjas_0.zip",
+      "license": "CC0-1.0",
+      "sha256": "f363c80ea1627548d336370750651b0d2d092978148ecfb3642717c2efb54b6b"
+    },
+    {
+      "name": "weapons.zip",
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "license": "CC0-1.0",
+      "sha256": "f80754a9c04854e30c9da89d0186540ad097309d98b41387b6e83029e2601421"
+    },
+    {
+      "name": "music.wav",
+      "author": "RandomMind",
+      "page": "https://opengameart.org/content/medieval-the-old-tower-inn",
+      "download": "https://opengameart.org/sites/default/files/Loop_The_Old_Tower_Inn.wav",
+      "license": "CC0-1.0",
+      "sha256": "e18b497fb0edde74a745c4b5a0b90b3fc346c44555f33e3a1485411bbcc171bc"
+    },
+    {
+      "name": "battle.mp3",
+      "author": "RandomMind",
+      "page": "https://opengameart.org/content/medieval-battle",
+      "download": "https://opengameart.org/sites/default/files/battle_8.mp3",
+      "license": "CC0-1.0",
+      "sha256": "0e7b681b9c29657deb31b96a19b716e339e0d11535dbd4f12641597b4c95522f"
+    },
+    {
+      "name": "victory.mp3",
+      "author": "RandomMind",
+      "page": "https://opengameart.org/content/medieval-victory-theme",
+      "download": "https://opengameart.org/sites/default/files/victory_0.mp3",
+      "license": "CC0-1.0",
+      "sha256": "2d9efe57361c016ee8c86853abb8a5f58ba30d59dbae222537165c000eb080c4"
+    },
+    {
+      "name": "defeat.mp3",
+      "author": "RandomMind",
+      "page": "https://opengameart.org/content/medieval-defeat-theme",
+      "download": "https://opengameart.org/sites/default/files/defeat_0.mp3",
+      "license": "CC0-1.0",
+      "sha256": "fe6124d13113ce9b330acf836a9f0b2402be1230d802e24368410cc2af6b769a"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Cinq cartes et champion neuronal fourni apres entrainement reel",
+    "pass": true
+  },
+  {
+    "name": "Dragon sauvage visible des le depart sans coeur",
+    "pass": true
+  },
+  {
+    "name": "Le dragon parcourt la carte pendant la preparation sans infliger de degats",
+    "pass": true
+  },
+  {
+    "name": "Laboratoire ouvert avec le resultat de validation fourni",
+    "pass": true
+  },
+  {
+    "name": "Entrainement dans un vrai Worker, population et duree prises en compte",
+    "pass": true
+  },
+  {
+    "name": "Pause : avancement du Worker fige, meilleur cerveau conserve",
+    "pass": true
+  },
+  {
+    "name": "Reprise poursuit la meme generation",
+    "pass": true
+  },
+  {
+    "name": "Arret libere le Worker sans perdre le cerveau",
+    "pass": true
+  },
+  {
+    "name": "Les simulations ne modifient pas partie ou campagne",
+    "pass": true
+  },
+  {
+    "name": "Validation separee sur trois graines sans mutation",
+    "pass": true
+  },
+  {
+    "name": "Relecture charge le defi normal et le reseau du meilleur cerveau",
+    "pass": true
+  },
+  {
+    "name": "Champion relu dans le vrai jeu p5 : victoire sans triche de statistiques",
+    "pass": true
+  },
+  {
+    "name": "Mode auto activable directement depuis la partie",
+    "pass": true
+  },
+  {
+    "name": "Un clic manuel reprend le commandement sans etre ecrase par IA",
+    "pass": true
+  },
+  {
+    "name": "Export reel du reseau et de ses poids",
+    "pass": true
+  },
+  {
+    "name": "Import de poids invalides refuse",
+    "pass": true
+  },
+  {
+    "name": "Cerveau importe conserve sans presenter ses metriques comme verifiees",
+    "pass": true
+  },
+  {
+    "name": "Meilleur cerveau conserve entre les sessions",
+    "pass": true
+  },
+  {
+    "name": "Laboratoire utilisable sur petit ecran sans debordement",
+    "pass": true
+  },
+  {
+    "name": "Aucune erreur JavaScript sur laboratoire auto et dragon",
+    "pass": true
+  }
+]

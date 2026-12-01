@@ -1,0 +1,5 @@
+.tools/
+__pycache__/
+/Bannieres_de_Brume.zip
+/artifacts/*
+!/artifacts/*-results.json

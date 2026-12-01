@@ -1,0 +1,63 @@
+"""Accueil, lettres de soldats et panneaux regroupés."""
+import json
+
+
+def run_menu_checks(browser,url,root):
+    results,errors=[],[]
+    page=browser.new_page(viewport={'width':1440,'height':960})
+    page.set_default_timeout(120000);page.on('pageerror',lambda e:errors.append(str(e)))
+    page.goto(url+'/');page.wait_for_function('window.battle?.menu');page.evaluate('noLoop()')
+
+    def check(name,expr,target=page):
+        assert target.evaluate(expr),name
+        results.append({'name':name,'pass':True})
+
+    check('Accueil par defaut et partie inaccessible derriere le menu','battle.menu.home&&document.getElementById("startScreen").getAttribute("aria-busy")==="false"&&document.querySelector(".workspace").inert')
+    check('Le titre est constitue de vrais soldats Vehicle avec une cible par lettre','battle.menu.soldiers.length>300&&battle.menu.soldiers.every(s=>s instanceof Vehicle&&s instanceof LetterSoldier&&Number.isFinite(s.target.x+s.target.y))')
+    page.evaluate('window.startGameState=JSON.stringify({time:battle.game.time,phase:battle.game.phase,units:battle.game.units.map(u=>[u.pos.x,u.pos.y,u.hp]),dragon:battle.game.dragon.pos});window.integrations=battle.menu.soldiers[0].integrations;for(let i=0;i<360;i++)battle.menu.tick(Config.step);battle.menu.draw(0)')
+    check('Soldats rassembles dans les lettres par Arrival et integration unique','battle.menu.soldiers[0].integrations===integrations+360&&battle.menu.soldiers.filter(s=>s.pos.dist(s.target)<3).length/battle.menu.soldiers.length>.97')
+    check('La partie reste figee pendant animation du titre','startGameState===JSON.stringify({time:battle.game.time,phase:battle.game.phase,units:battle.game.units.map(u=>[u.pos.x,u.pos.y,u.hp]),dragon:battle.game.dragon.pos})')
+    point=page.evaluate('(()=>{const r=document.getElementById("titleCanvas").getBoundingClientRect(),p=battle.menu.soldiers[Math.floor(battle.menu.soldiers.length*.25)].target;return {x:r.x+p.x/1100*r.width,y:r.y+p.y/390*r.height};})()')
+    page.mouse.move(point['x'],point['y']);page.evaluate('for(let i=0;i<90;i++)battle.menu.tick(Config.step)')
+    check('Survol reel : les soldats evitent la souris puis reviennent aux lettres','battle.menu.pointer!==null&&battle.menu.soldiers.some(s=>s.pos.dist(s.target)>20)')
+    page.mouse.move(0,0);page.evaluate('for(let i=0;i<300;i++)battle.menu.tick(Config.step);battle.menu.draw(0)')
+    page.screenshot(path=str(root/'artifacts/menu-home.png'))
+    page.evaluate('window.titleState=JSON.stringify(battle.menu.soldiers.map(s=>[s.pos.x,s.pos.y,s.vel.x,s.vel.y,s.phase]));battle.menu.draw(0)')
+    check('Rendu du titre sans mutation physique','titleState===JSON.stringify(battle.menu.soldiers.map(s=>[s.pos.x,s.pos.y,s.vel.x,s.vel.y,s.phase]))')
+    page.locator('#homeReform').click();page.evaluate('for(let i=0;i<30;i++)battle.menu.tick(Config.step)')
+    check('Dispersion du titre par forces sans teleportation','battle.menu.scatterUntil>battle.menu.clock&&battle.menu.soldiers.some(s=>s.pos.dist(s.target)>20)&&battle.menu.soldiers.every(s=>s.vel.mag()<=s.maxSpeed+.001)')
+    page.locator('#homePlay').click()
+    check('Jouer ouvre un terrain avec les panneaux fermes','!battle.menu.home&&!document.querySelector(".workspace").inert&&!document.body.classList.contains("command-open")')
+    page.evaluate('battle.renderer.draw(0,1)');page.screenshot(path=str(root/'artifacts/menu-battle-clean.png'))
+    page.locator('#armyPanelButton').click()
+    check('Onglet Armee : recrutement visible et formations rangees','document.querySelector(".command-panel").dataset.pane==="army"&&document.getElementById("rosterList").checkVisibility()&&!document.getElementById("formationScope").checkVisibility()')
+    page.locator('[data-command-tab="formation"]').click()
+    check('Onglet Formations sans recrutement ni IA','document.getElementById("formationScope").checkVisibility()&&!document.getElementById("rosterList").checkVisibility()&&!document.getElementById("autoToggle").checkVisibility()')
+    page.screenshot(path=str(root/'artifacts/menu-command-panel.png'))
+    page.locator('#closeCommandPanel').click();page.locator('#homeButton').click();page.locator('#homeSimulation').click()
+    check('Acces Simulation depuis accueil','battle.simulation.active&&!battle.menu.home&&document.getElementById("simulationSidebar").dataset.tab==="run"')
+    page.locator('[data-sim-tab="settings"]').click()
+    check('Reglages de simulation regroupes dans leur onglet','document.getElementById("simEditScenario").checkVisibility()&&document.getElementById("simPopulation").checkVisibility()')
+    page.locator('[data-sim-tab="brain"]').click()
+    check('Onglet Cerveau isole reseau et classement','document.getElementById("simNetwork").checkVisibility()&&!document.getElementById("simPopulation").checkVisibility()')
+    page.locator('#homeButton').click();page.locator('#homeEditor').click()
+    check('Acces direct editeur depuis accueil','document.getElementById("scenarioDialog").open&&document.getElementById("scenarioDialog").dataset.tab==="map"')
+    check('Carte seule sans effectifs ni 133 variables affiches','document.getElementById("sceneCanvas").checkVisibility()&&!document.getElementById("sceneRosters").checkVisibility()&&!document.getElementById("sceneSearch").checkVisibility()')
+    page.locator('[data-scene-tab="army"]').click()
+    check('Armees et regles sur un ecran dedie','document.getElementById("sceneRosters").checkVisibility()&&document.getElementById("sceneWeather").checkVisibility()&&!document.getElementById("sceneCanvas").checkVisibility()')
+    page.locator('[data-scene-tab="variables"]').click()
+    check('Variables accessibles par groupe et recherche','document.getElementById("sceneSearch").checkVisibility()&&document.getElementById("scene-steering-wanderWeight").checkVisibility()')
+    page.screenshot(path=str(root/'artifacts/menu-editor-variables.png'))
+    page.locator('#sceneClose').click();page.locator('#homeButton').click();page.keyboard.press('e')
+    check('Raccourcis de combat inactifs dans accueil','battle.menu.home&&!battle.game.chargeMode')
+    context=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,reduced_motion='reduce')
+    mobile=context.new_page();mobile.on('pageerror',lambda e:errors.append(str(e)));mobile.goto(url+'/');mobile.wait_for_function('window.battle?.menu');mobile.evaluate('noLoop();battle.menu.draw(0)')
+    check('Preference de mouvement reduit : lettres deja formees','battle.menu.reduced&&battle.menu.soldiers.every(s=>s.pos.dist(s.target)<.01)',mobile)
+    check('Accueil mobile sans debordement et lancement visible','document.documentElement.scrollWidth<=innerWidth&&document.getElementById("homePlay").getBoundingClientRect().bottom<innerHeight',mobile)
+    mobile.screenshot(path=str(root/'artifacts/menu-home-mobile.png'))
+    mobile.locator('#homePlay').tap();mobile.locator('#armyPanelButton').tap()
+    check('Panneau mobile ouvrable et refermable','document.body.classList.contains("command-open")&&document.getElementById("closeCommandPanel").checkVisibility()',mobile)
+    mobile.locator('#closeCommandPanel').tap();mobile.evaluate('battle.renderer.draw(0,1)');mobile.screenshot(path=str(root/'artifacts/menu-battle-mobile.png'))
+    check('Les barres des chateaux restent compactes sur mobile','document.querySelector(".castle-score").getBoundingClientRect().height<85',mobile)
+    assert not errors,errors;results.append({'name':'Aucune erreur JavaScript dans accueil et nouveaux menus','pass':True})
+    (root/'artifacts/menu-results.json').write_text(json.dumps(results,ensure_ascii=False,indent=2),encoding='utf-8');context.close();page.close();return results

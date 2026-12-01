@@ -1,0 +1,193 @@
+{
+  "checks": [
+    {
+      "name": "Les deux camps sont orientes vers adversaire au depart",
+      "pass": true
+    },
+    {
+      "name": "Rangs immobiles aligns apres vrai rassemblement",
+      "pass": true
+    },
+    {
+      "name": "Formation stabilisee suit orientation du chef vers gauche",
+      "pass": true
+    },
+    {
+      "name": "Dessiner sprites ne modifie pas leur orientation physique",
+      "pass": true
+    },
+    {
+      "name": "Bouton Charger visible avant bataille avec libelle complet",
+      "pass": true
+    },
+    {
+      "name": "Charger au clic lance toute armee sans devoir selectionner tout",
+      "pass": true
+    },
+    {
+      "name": "Raccourci F declenche aussi charge generale",
+      "pass": true
+    },
+    {
+      "name": "Terrain agrandi et texture aux bonnes dimensions",
+      "pass": true
+    },
+    {
+      "name": "Vue initiale remplit ecran sans exterieur de carte",
+      "pass": true
+    },
+    {
+      "name": "En preparation toucher ennemi ne lance pas un combat",
+      "pass": true
+    },
+    {
+      "name": "Clic gauche ennemi donne attaque ciblee et marqueur rouge",
+      "pass": true
+    },
+    {
+      "name": "Poursuite de la cible avant portee de melee",
+      "pass": true
+    },
+    {
+      "name": "Attaques automatiques infligent des degats reels au clic",
+      "pass": true
+    },
+    {
+      "name": "Les combattants regardent leur cible en melee",
+      "pass": true
+    },
+    {
+      "name": "Cliquer autre ennemi change immediatement de cible",
+      "pass": true
+    },
+    {
+      "name": "Cliquer sol annule attaque et donne un deplacement",
+      "pass": true
+    },
+    {
+      "name": "Clic droit ennemi donne aussi attaque ciblee",
+      "pass": true
+    },
+    {
+      "name": "Archer tire et inflige des degats sur la cible cliquee",
+      "pass": true
+    },
+    {
+      "name": "Attaque de groupe : meme cible pour tous les allies selectionnes",
+      "pass": true
+    },
+    {
+      "name": "Camera libre avance quand souris atteint bord du terrain",
+      "pass": true
+    },
+    {
+      "name": "Camera verrouillee ignore exploration aux bords",
+      "pass": true
+    },
+    {
+      "name": "Camera bornee carte 1 coin 1",
+      "pass": true
+    },
+    {
+      "name": "Camera bornee carte 1 coin 2",
+      "pass": true
+    },
+    {
+      "name": "Camera bornee carte 1 coin 3",
+      "pass": true
+    },
+    {
+      "name": "Camera bornee carte 1 coin 4",
+      "pass": true
+    },
+    {
+      "name": "Camera bornee carte 2 coin 1",
+      "pass": true
+    },
+    {
+      "name": "Camera bornee carte 2 coin 2",
+      "pass": true
+    },
+    {
+      "name": "Camera bornee carte 2 coin 3",
+      "pass": true
+    },
+    {
+      "name": "Camera bornee carte 2 coin 4",
+      "pass": true
+    },
+    {
+      "name": "Camera bornee carte 3 coin 1",
+      "pass": true
+    },
+    {
+      "name": "Camera bornee carte 3 coin 2",
+      "pass": true
+    },
+    {
+      "name": "Camera bornee carte 3 coin 3",
+      "pass": true
+    },
+    {
+      "name": "Camera bornee carte 3 coin 4",
+      "pass": true
+    },
+    {
+      "name": "Camera bornee carte 4 coin 1",
+      "pass": true
+    },
+    {
+      "name": "Camera bornee carte 4 coin 2",
+      "pass": true
+    },
+    {
+      "name": "Camera bornee carte 4 coin 3",
+      "pass": true
+    },
+    {
+      "name": "Camera bornee carte 4 coin 4",
+      "pass": true
+    },
+    {
+      "name": "Charger au toucher donne assaut general",
+      "pass": true
+    },
+    {
+      "name": "Tap ennemi donne un ordre attaque sur grand ecran portrait",
+      "pass": true
+    },
+    {
+      "name": "Attaque tactile poursuit et inflige des degats",
+      "pass": true
+    },
+    {
+      "name": "Redimensionnement 769x1536 sans vide",
+      "pass": true
+    },
+    {
+      "name": "Bouton Charger lisible et accessible 769x1536",
+      "pass": true
+    },
+    {
+      "name": "Redimensionnement 390x844 sans vide",
+      "pass": true
+    },
+    {
+      "name": "Bouton Charger lisible et accessible 390x844",
+      "pass": true
+    },
+    {
+      "name": "Redimensionnement 1536x769 sans vide",
+      "pass": true
+    },
+    {
+      "name": "Bouton Charger lisible et accessible 1536x769",
+      "pass": true
+    },
+    {
+      "name": "Aucune erreur JavaScript pendant combat et exploration",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

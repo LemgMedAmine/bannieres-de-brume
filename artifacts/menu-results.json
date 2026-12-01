@@ -1,0 +1,94 @@
+[
+  {
+    "name": "Accueil par defaut et partie inaccessible derriere le menu",
+    "pass": true
+  },
+  {
+    "name": "Le titre est constitue de vrais soldats Vehicle avec une cible par lettre",
+    "pass": true
+  },
+  {
+    "name": "Soldats rassembles dans les lettres par Arrival et integration unique",
+    "pass": true
+  },
+  {
+    "name": "La partie reste figee pendant animation du titre",
+    "pass": true
+  },
+  {
+    "name": "Survol reel : les soldats evitent la souris puis reviennent aux lettres",
+    "pass": true
+  },
+  {
+    "name": "Rendu du titre sans mutation physique",
+    "pass": true
+  },
+  {
+    "name": "Dispersion du titre par forces sans teleportation",
+    "pass": true
+  },
+  {
+    "name": "Jouer ouvre un terrain avec les panneaux fermes",
+    "pass": true
+  },
+  {
+    "name": "Onglet Armee : recrutement visible et formations rangees",
+    "pass": true
+  },
+  {
+    "name": "Onglet Formations sans recrutement ni IA",
+    "pass": true
+  },
+  {
+    "name": "Acces Simulation depuis accueil",
+    "pass": true
+  },
+  {
+    "name": "Reglages de simulation regroupes dans leur onglet",
+    "pass": true
+  },
+  {
+    "name": "Onglet Cerveau isole reseau et classement",
+    "pass": true
+  },
+  {
+    "name": "Acces direct editeur depuis accueil",
+    "pass": true
+  },
+  {
+    "name": "Carte seule sans effectifs ni 133 variables affiches",
+    "pass": true
+  },
+  {
+    "name": "Armees et regles sur un ecran dedie",
+    "pass": true
+  },
+  {
+    "name": "Variables accessibles par groupe et recherche",
+    "pass": true
+  },
+  {
+    "name": "Raccourcis de combat inactifs dans accueil",
+    "pass": true
+  },
+  {
+    "name": "Preference de mouvement reduit : lettres deja formees",
+    "pass": true
+  },
+  {
+    "name": "Accueil mobile sans debordement et lancement visible",
+    "pass": true
+  },
+  {
+    "name": "Panneau mobile ouvrable et refermable",
+    "pass": true
+  },
+  {
+    "name": "Les barres des chateaux restent compactes sur mobile",
+    "pass": true
+  },
+  {
+    "name": "Aucune erreur JavaScript dans accueil et nouveaux menus",
+    "pass": true
+  }
+]

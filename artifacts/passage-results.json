@@ -1,0 +1,57 @@
+{
+  "checks": [
+    {
+      "name": "Clic du chef donne destination a travers les rangs",
+      "pass": true
+    },
+    {
+      "name": "Les soldats degagent le couloir du chef en mouvement",
+      "pass": true
+    },
+    {
+      "name": "Debug exporte mode, cap et etat de passage",
+      "pass": true
+    },
+    {
+      "name": "Rendu debug ne modifie pas trajectoires ni etats de passage",
+      "pass": true
+    },
+    {
+      "name": "Le chef a traverse et les troupes sont reformees dans son dos",
+      "pass": true
+    },
+    {
+      "name": "E active charge et indicateur sans rappel de formation",
+      "pass": true
+    },
+    {
+      "name": "E suivant remet toute la troupe en suivi derriere chef",
+      "pass": true
+    },
+    {
+      "name": "En charge les troupes contournent le chef au lieu de degager puis attendre",
+      "pass": true
+    },
+    {
+      "name": "Assaut continue apres depassement du chef",
+      "pass": true
+    },
+    {
+      "name": "Bouton charge permet aussi de revenir en formation",
+      "pass": true
+    },
+    {
+      "name": "E en pause change mode sans faire avancer les unites",
+      "pass": true
+    },
+    {
+      "name": "E respecte le focus des curseurs",
+      "pass": true
+    },
+    {
+      "name": "Aucune erreur JavaScript dans le suivi et les modes de passage",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

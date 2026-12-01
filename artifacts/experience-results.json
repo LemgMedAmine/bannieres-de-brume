@@ -1,0 +1,113 @@
+{
+  "results": [
+    {
+      "name": "Aucun AudioContext avant interaction",
+      "pass": true
+    },
+    {
+      "name": "Aide distincte sans lancement : play",
+      "pass": true
+    },
+    {
+      "name": "Aide distincte sans lancement : duel",
+      "pass": true
+    },
+    {
+      "name": "Aide distincte sans lancement : simulation",
+      "pass": true
+    },
+    {
+      "name": "Aide distincte sans lancement : editor",
+      "pass": true
+    },
+    {
+      "name": "Audio médiéval décodé, deux musiques et absence d’échec",
+      "pass": true
+    },
+    {
+      "name": "Signal audio réel des effets en sortie",
+      "pass": true
+    },
+    {
+      "name": "Muet coupe le gain et les voix immédiatement",
+      "pass": true
+    },
+    {
+      "name": "Volumes et muet restaurés au rechargement",
+      "pass": true
+    },
+    {
+      "name": "Aide fige le duel et intercepte ses touches",
+      "pass": true
+    },
+    {
+      "name": "Échap ferme l’aide sans quitter le duel",
+      "pass": true
+    },
+    {
+      "name": "Attaques, bouclier, parade et résultat déclenchent leurs sons ; autre mode silencieux",
+      "pass": true
+    },
+    {
+      "name": "Les équipements gardent leur prise sur tous les rigs et toutes les frappes",
+      "pass": true
+    },
+    {
+      "name": "Contact des animations synchronisé avec les dégâts",
+      "pass": true
+    },
+    {
+      "name": "Garde figée sans accumulation de rotations",
+      "pass": true
+    },
+    {
+      "name": "La chute continue après le résultat et se fige en pause",
+      "pass": true
+    },
+    {
+      "name": "Effets tactiques visibles sonorisés, hors écran et simulation muets",
+      "pass": true
+    },
+    {
+      "name": "Aide tactique empêche le lancement accidentel de bataille",
+      "pass": true
+    },
+    {
+      "name": "Aide de simulation bloque le lancement clavier",
+      "pass": true
+    },
+    {
+      "name": "Aide de l’éditeur au-dessus du dialogue sans le fermer",
+      "pass": true
+    },
+    {
+      "name": "Fermer l’aide retrouve l’éditeur",
+      "pass": true
+    },
+    {
+      "name": "Accueil mobile sans débordement",
+      "pass": true
+    },
+    {
+      "name": "Aide tactile : play",
+      "pass": true
+    },
+    {
+      "name": "Aide tactile : duel",
+      "pass": true
+    },
+    {
+      "name": "Aide tactile : simulation",
+      "pass": true
+    },
+    {
+      "name": "Aide tactile : editor",
+      "pass": true
+    },
+    {
+      "name": "Duel mobile et aide accessibles sans débordement",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

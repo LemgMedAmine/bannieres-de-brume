@@ -1,0 +1,145 @@
+{
+  "results": [
+    {
+      "name": "Mana gagnee par les deux combattants sur degats reels",
+      "pass": true
+    },
+    {
+      "name": "Portee reelle : aucun degat a distance",
+      "pass": true
+    },
+    {
+      "name": "Une frappe ne touche qu’une fois",
+      "pass": true
+    },
+    {
+      "name": "Garde reduit les degats ; parade parfaite etourdit",
+      "pass": true
+    },
+    {
+      "name": "Attaque lourde brise une garde, sans parade parfaite",
+      "pass": true
+    },
+    {
+      "name": "Esquive invulnerable et recuperation obligatoire",
+      "pass": true
+    },
+    {
+      "name": "Combo chaine trois frappes distinctes",
+      "pass": true
+    },
+    {
+      "name": "Competences refusent mana insuffisante et respectent leur recuperation",
+      "pass": true
+    },
+    {
+      "name": "Kael possede un pas invulnerable et un bonus offensif",
+      "pass": true
+    },
+    {
+      "name": "Ultime consomme 100 mana et frappe plus fort",
+      "pass": true
+    },
+    {
+      "name": "Boss adapte son contre aux gardes observees",
+      "pass": true
+    },
+    {
+      "name": "Profil manuel observe actions et deplacements, jamais les essais auto",
+      "pass": true
+    },
+    {
+      "name": "Integration physique unique et limites finies sur 600 pas",
+      "pass": true
+    },
+    {
+      "name": "Pause gele temps, positions et degats",
+      "pass": true
+    },
+    {
+      "name": "Difficulte et pression croissent avec temps et nouveaux duels",
+      "pass": true
+    },
+    {
+      "name": "Simulation enchaine les duels sans modifier les statistiques manuelles",
+      "pass": true
+    },
+    {
+      "name": "Pause entre deux resultats suspend aussi le passage automatique",
+      "pass": true
+    },
+    {
+      "name": "Historique et mana bornes apres longue simulation",
+      "pass": true
+    },
+    {
+      "name": "Sauvegarde validee et restauree ; JSON corrompu ignore",
+      "pass": true
+    },
+    {
+      "name": "Vrai contexte WebGL, modeles importes articules et 60 soldats",
+      "pass": true
+    },
+    {
+      "name": "Epees et boucliers suivent les mains de chaque squelette",
+      "pass": true
+    },
+    {
+      "name": "Armures texturees et ombres actives",
+      "pass": true
+    },
+    {
+      "name": "Deplacement manuel reel au clavier",
+      "pass": true
+    },
+    {
+      "name": "Attaque clavier et isolation des raccourcis de bataille",
+      "pass": true
+    },
+    {
+      "name": "Pause via interface",
+      "pass": true
+    },
+    {
+      "name": "Auto avance les deux combattants",
+      "pass": true
+    },
+    {
+      "name": "Choix de commandant et competences correspondantes",
+      "pass": true
+    },
+    {
+      "name": "Simulation acceleree et commandes manuelles desactivees",
+      "pass": true
+    },
+    {
+      "name": "Retour au menu suspend le duel",
+      "pass": true
+    },
+    {
+      "name": "Partie tactique retrouvee intacte",
+      "pass": true
+    },
+    {
+      "name": "Retour au duel conserve mode et choix",
+      "pass": true
+    },
+    {
+      "name": "Lien direct et mobile sans debordement",
+      "pass": true
+    },
+    {
+      "name": "Deplacement tactile accessible",
+      "pass": true
+    },
+    {
+      "name": "Attaque tactile accessible",
+      "pass": true
+    },
+    {
+      "name": "Aucune erreur JavaScript",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,414 @@
+[
+  {
+    "name": "Forces bornées, pures et vecteurs nuls",
+    "pass": true
+  },
+  {
+    "name": "Intégration unique, vitesse bornée, accélération remise à zéro",
+    "pass": true
+  },
+  {
+    "name": "Masse, cap stable et prédiction à vitesse nulle",
+    "pass": true
+  },
+  {
+    "name": "Grille spatiale : frontière et recyclage des cellules",
+    "pass": true
+  },
+  {
+    "name": "Six effets météo distincts et restauration des paramètres",
+    "pass": true
+  },
+  {
+    "name": "Obstacles héritant de Vehicle et debug désactivé",
+    "pass": true
+  },
+  {
+    "name": "Interpolation : état physique précédent conservé sans double intégration",
+    "pass": true
+  },
+  {
+    "name": "File de priorité A* et réutilisation des tableaux de recherche",
+    "pass": true
+  },
+  {
+    "name": "Un ordre immobile ne recalcule pas le chemin à chaque seconde",
+    "pass": true
+  },
+  {
+    "name": "Cadence visuelle indépendante de la physique",
+    "pass": true
+  },
+  {
+    "name": "Catalogue complet : forces pures, finies et bornées pour chaque comportement",
+    "pass": true
+  },
+  {
+    "name": "Quatre cartes : chemins de traversée et objectifs accessibles",
+    "pass": true
+  },
+  {
+    "name": "Déploiement interdit hors zone, recrutement et identité préservée",
+    "pass": true
+  },
+  {
+    "name": "Difficultés : fréquence de décision, PV et algorithmes distincts",
+    "pass": true
+  },
+  {
+    "name": "Contre de classe, armure et dégâts de zone",
+    "pass": true
+  },
+  {
+    "name": "Combat simulé : projectiles, zone, pertes et fin de bataille",
+    "pass": true
+  },
+  {
+    "name": "Siege : seule la destruction du chateau decide victoire et defaite, prime unique",
+    "pass": true
+  },
+  {
+    "name": "Curseurs de PV : ratio préservé et nouvelles unités cohérentes",
+    "pass": true
+  },
+  {
+    "name": "Simulation 20 secondes par carte : intégration, collisions, valeurs finies",
+    "pass": true
+  },
+  {
+    "name": "Traversée réelle de chaque carte par steering et A*, sans téléportation",
+    "pass": true
+  },
+  {
+    "name": "Placement libre conserve positions et identites sur les quatre cartes",
+    "pass": true
+  },
+  {
+    "name": "Configurer et editer une formation ne declenche aucun rassemblement",
+    "pass": true
+  },
+  {
+    "name": "Rassemblement avant bataille : mouvement physique, camp et combat fige",
+    "pass": true
+  },
+  {
+    "name": "Activation par classe, liberation et ordre individuel independants",
+    "pass": true
+  },
+  {
+    "name": "Ordres de groupe : ecarts conserves, collisions et limites refusees",
+    "pass": true
+  },
+  {
+    "name": "Sans selection le commandant marche au clic sans poursuivre un ennemi",
+    "pass": true
+  },
+  {
+    "name": "Formation trop etendue refusee sans activer ni teleporter les troupes",
+    "pass": true
+  },
+  {
+    "name": "Une formation garde des places distinctes quand le chef est place au bord du camp",
+    "pass": true
+  },
+  {
+    "name": "Formation personnalisee suit le commandant puis reste active en bataille",
+    "pass": true
+  },
+  {
+    "name": "Orientation initiale des cinq classes : les deux camps se font face",
+    "pass": true
+  },
+  {
+    "name": "Apres rassemblement les rangs regardent dans le sens du chef",
+    "pass": true
+  },
+  {
+    "name": "Garde stable : petites corrections et direction verticale ne retournent pas sprite",
+    "pass": true
+  },
+  {
+    "name": "En attaque ou repli le tireur regarde ennemi meme sans avancer vers lui",
+    "pass": true
+  },
+  {
+    "name": "Placement libre et liberation avant bataille alignent le regard sur le chef",
+    "pass": true
+  },
+  {
+    "name": "Charge generale : lance bataille et fait avancer toute armee sans cible visible",
+    "pass": true
+  },
+  {
+    "name": "Charge : les troupes acquierent leurs ennemis et infligent des degats separement",
+    "pass": true
+  },
+  {
+    "name": "Charge en pause attend reprise, ordre individuel ne detourne pas autres troupes",
+    "pass": true
+  },
+  {
+    "name": "Cible explicite : approche puis degats reels pour les cinq classes",
+    "pass": true
+  },
+  {
+    "name": "Attaque a distance : tire sans marcher sur la cible",
+    "pass": true
+  },
+  {
+    "name": "La cible choisie reste prioritaire sur un ennemi plus proche",
+    "pass": true
+  },
+  {
+    "name": "Changer de cible puis cliquer le sol remplace immediatement attaque",
+    "pass": true
+  },
+  {
+    "name": "Mort de la cible arrete la poursuite sans ordre obsolete",
+    "pass": true
+  },
+  {
+    "name": "Cible hors vision : derniere position connue, sans suivi a travers brouillard",
+    "pass": true
+  },
+  {
+    "name": "Ordre attaque refuse avant bataille et sur allie, selection vide reprend chef",
+    "pass": true
+  },
+  {
+    "name": "Camera : aucun vide aux coins, a tous zooms et formats",
+    "pass": true
+  },
+  {
+    "name": "Camera : projection inverse et suivi physique borne pres des limites",
+    "pass": true
+  },
+  {
+    "name": "Quatre cartes agrandies : limites, passages et camps coherents",
+    "pass": true
+  },
+  {
+    "name": "Forces de passage : vecteurs p5 purs, finis et bornes",
+    "pass": true
+  },
+  {
+    "name": "La ligne, le coin et la colonne restent dans le dos du chef apres rotation",
+    "pass": true
+  },
+  {
+    "name": "Le cercle reste centré sur le chef au déploiement et après un virage en bataille",
+    "pass": true
+  },
+  {
+    "name": "Le cercle par classe conserve son centre quand une autre classe forme ses rangs",
+    "pass": true
+  },
+  {
+    "name": "Le chef traverse ses rangs, les soldats cedent puis reforment derriere lui",
+    "pass": true
+  },
+  {
+    "name": "En charge les soldats contournent un chef immobile sans ecartement ni rappel",
+    "pass": true
+  },
+  {
+    "name": "Sortie de charge restaure suivi derriere chef sans teleportation, pause conservee",
+    "pass": true
+  },
+  {
+    "name": "Une classe rappelée se reforme pendant que les autres chargent",
+    "pass": true
+  },
+  {
+    "name": "Mort du chef en pause : caméra libre et ordres des survivants",
+    "pass": true
+  },
+  {
+    "name": "En charge un chef croise les soldats en mouvement et ceux-ci continuent assaut",
+    "pass": true
+  },
+  {
+    "name": "Un cote bouche par un mur fait choisir le cote libre pour le passage",
+    "pass": true
+  },
+  {
+    "name": "La charge peut etre desactivee meme si le chef est le dernier allie",
+    "pass": true
+  },
+  {
+    "name": "Effets de combat : degats et cadence conserves pour les cinq classes",
+    "pass": true
+  },
+  {
+    "name": "Direction du sang, recul et animation de charge vers la gauche",
+    "pass": true
+  },
+  {
+    "name": "Projectiles : sang sur touche, poussiere sur rate et explosion magique unique",
+    "pass": true
+  },
+  {
+    "name": "Mort : un seul corps, aucun effet ni degat sur cible morte ou degat nul",
+    "pass": true
+  },
+  {
+    "name": "Effets : Vehicle, integration unique, duree finie et plafond immediat",
+    "pass": true
+  },
+  {
+    "name": "Pause et nouveau niveau : horloges et effets de combat coherents",
+    "pass": true
+  },
+  {
+    "name": "Cent soldats et un commandant par camp sur les quatre cartes",
+    "pass": true
+  },
+  {
+    "name": "Recrutement : limite 100 et composition de cent cavaliers finançable",
+    "pass": true
+  },
+  {
+    "name": "Dragon : vrai Wander, force bornee, integration unique et vol dans les limites",
+    "pass": true
+  },
+  {
+    "name": "Dragon sauvage : choix aleatoire dans les deux camps, preparation puis projectile",
+    "pass": true
+  },
+  {
+    "name": "Dragon : aucun souffle sans detection, morts exclus et probabilite respectee",
+    "pass": true
+  },
+  {
+    "name": "Coeur sur terrain libre, hors camp et accessible sur chaque carte",
+    "pass": true
+  },
+  {
+    "name": "Coeur : tout soldat allie le recupere en bataille, jamais ennemi ou deploiement",
+    "pass": true
+  },
+  {
+    "name": "Pouvoir unique : vise exacte, pas de consommation sur entree invalide ou pause",
+    "pass": true
+  },
+  {
+    "name": "Souffle sauvage blesse les deux camps ; feu lie protege allies et respecte rayon",
+    "pass": true
+  },
+  {
+    "name": "Boule geante : trajet physique jusqu au point vise et explosion unique",
+    "pass": true
+  },
+  {
+    "name": "Pause gele dragon coeur et feu ; changement de carte restaure pacte et armees",
+    "pass": true
+  },
+  {
+    "name": "Quatre cartes : deux chateaux solides, accessibles et drake propre au biome",
+    "pass": true
+  },
+  {
+    "name": "Clic de siege accepte les chateaux adverses, refuse allies et deploiement",
+    "pass": true
+  },
+  {
+    "name": "Cinq classes : approche du mur puis degats reels sur le chateau",
+    "pass": true
+  },
+  {
+    "name": "Defenses du chateau : acquisition, projectile et degats repliques",
+    "pass": true
+  },
+  {
+    "name": "Feu du dragon et magie endommagent les murs ; aucune projection de sang du chateau",
+    "pass": true
+  },
+  {
+    "name": "Mode developpeur : validation, bornes et export import sans cle inconnue",
+    "pass": true
+  },
+  {
+    "name": "Modificateurs de classe et de camp : hp vitesse detection degats armure cadence endurance",
+    "pass": true
+  },
+  {
+    "name": "HP des chateaux : ratio conserve et champs individuels independants",
+    "pass": true
+  },
+  {
+    "name": "Modificateurs dragon et projectiles appliques aux vraies instances",
+    "pass": true
+  },
+  {
+    "name": "Les unites futures et les changements de carte gardent les reglages actifs",
+    "pass": true
+  },
+  {
+    "name": "Reseau 20-16-12 : 540 poids, inference finie, reponse aux observations et import valide",
+    "pass": true
+  },
+  {
+    "name": "Mutations : parent intact, elite copiable et variation des poids bornee",
+    "pass": true
+  },
+  {
+    "name": "Vecteurs Worker : memes operations que p5 pour les forces et integrations",
+    "pass": true
+  },
+  {
+    "name": "Moteur Worker et p5 : memes trajectoires et degats sur 40 secondes du defi",
+    "pass": true
+  },
+  {
+    "name": "Selection evolutive : graines communes, deux generations et meilleur jamais perdu",
+    "pass": true
+  },
+  {
+    "name": "Simulation isolee : 100 contre 100, modificateurs et sauvegarde exclus",
+    "pass": true
+  },
+  {
+    "name": "Defi adaptatif : la defense reagit aux rangs serres puis aux tireurs disperses",
+    "pass": true
+  },
+  {
+    "name": "Dragon visible avant le coeur : errance au deploiement, pas de degats, pause respectee",
+    "pass": true
+  },
+  {
+    "name": "Scenarios : modele versionne, 133 variables et round trip sans modifier Config ou Levels",
+    "pass": true
+  },
+  {
+    "name": "Scenarios : rejet de geometrie invalide, NaN, effectifs et parametres hors limites",
+    "pass": true
+  },
+  {
+    "name": "Scenario applique : effectifs exacts, positions, PV et steering dans les vraies entites",
+    "pass": true
+  },
+  {
+    "name": "Wander : coefficient nul, rayon distance et variation changent effectivement la force",
+    "pass": true
+  },
+  {
+    "name": "Eau et pont : navigation praticable sur le pont mais bloquee dans la riviere",
+    "pass": true
+  },
+  {
+    "name": "Steering force par camp : Wander utilise ses coefficients meme apres les ordres IA",
+    "pass": true
+  },
+  {
+    "name": "Score personnalise et normalisation des pertes avec de petites armees",
+    "pass": true
+  },
+  {
+    "name": "Evolution personnalisee : memes regles sur deux generations, elite et isolation",
+    "pass": true
+  },
+  {
+    "name": "Taux et amplitude de mutation s appliquent des la premiere generation",
+    "pass": true
+  }
+]

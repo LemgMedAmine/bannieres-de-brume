@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Depart reel : 100 soldats dans chacun des deux camps",
+    "pass": true
+  },
+  {
+    "name": "Recrutement bloque a 100, budget suffisant et bouton dragon verrouille",
+    "pass": true
+  },
+  {
+    "name": "Clic sur le coeur envoie un soldat a sa position",
+    "pass": true
+  },
+  {
+    "name": "Collecte par marche physique : pacte pret, coeur retire, dragon apaise",
+    "pass": true
+  },
+  {
+    "name": "R hors terrain ne consomme pas le feu",
+    "pass": true
+  },
+  {
+    "name": "R protege les champs de saisie",
+    "pass": true
+  },
+  {
+    "name": "R et bouton indisponibles en pause",
+    "pass": true
+  },
+  {
+    "name": "R vise le point de la souris et consomme exactement une charge",
+    "pass": true
+  },
+  {
+    "name": "Une boule geante est effectivement lancee apres preparation",
+    "pass": true
+  },
+  {
+    "name": "Explosion geante : cible blessee, allies epargnes et sol brule",
+    "pass": true
+  },
+  {
+    "name": "Appuis suivants ne rechargent pas le pouvoir",
+    "pass": true
+  },
+  {
+    "name": "Dessiner le dragon ne modifie pas sa physique ni ses horloges",
+    "pass": true
+  },
+  {
+    "name": "Maj R conserve le rassemblement des 100 soldats",
+    "pass": true
+  },
+  {
+    "name": "Petit ecran : panneau du pacte dans la surface du jeu",
+    "pass": true
+  },
+  {
+    "name": "Bouton tactile active la visee sans consommer",
+    "pass": true
+  },
+  {
+    "name": "Toucher du terrain lance le pouvoir a la bonne position",
+    "pass": true
+  },
+  {
+    "name": "Aucune erreur JavaScript sur ordinateur et tactile",
+    "pass": true
+  }
+]

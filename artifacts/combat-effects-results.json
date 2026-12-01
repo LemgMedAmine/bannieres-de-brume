@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Anticipation des cinq classes avant le coup",
+    "pass": true
+  },
+  {
+    "name": "Declenchement visuel des cinq classes",
+    "pass": true
+  },
+  {
+    "name": "Image modifiee par les attaques",
+    "pass": true
+  },
+  {
+    "name": "Sang, etincelles, traces au sol et explosion visibles",
+    "pass": true
+  },
+  {
+    "name": "Rendu des impacts sans mutation ni tirage aleatoire",
+    "pass": true
+  },
+  {
+    "name": "Fin de geste puis retour a la garde",
+    "pass": true
+  },
+  {
+    "name": "Brouillard : effets ennemis caches hors vision",
+    "pass": true
+  },
+  {
+    "name": "Corps au sol avec extinction progressive",
+    "pass": true
+  },
+  {
+    "name": "Pause : animation et particules figees au rendu",
+    "pass": true
+  },
+  {
+    "name": "Combat reel : effets bornes pendant une melee prolongee",
+    "pass": true
+  },
+  {
+    "name": "Rendu après la mort du commandant quand un soldat boucle son animation de marche",
+    "pass": true
+  },
+  {
+    "name": "Rendu du dragon à la jonction de deux cycles de vol",
+    "pass": true
+  },
+  {
+    "name": "Aucune erreur JavaScript dans les nouveaux rendus",
+    "pass": true
+  }
+]

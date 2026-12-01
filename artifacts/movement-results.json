@@ -1,0 +1,113 @@
+{
+  "checks": [
+    {
+      "name": "Clic gauche sur le sol place le commandant et conserve sa selection",
+      "pass": true
+    },
+    {
+      "name": "Clic sans selection reprend automatiquement le commandant",
+      "pass": true
+    },
+    {
+      "name": "Glissement : apercu sans deplacer physiquement avant relachement",
+      "pass": true
+    },
+    {
+      "name": "Glisser-deposer une troupe dans le camp",
+      "pass": true
+    },
+    {
+      "name": "Clic hors camp refuse avec marqueur rouge",
+      "pass": true
+    },
+    {
+      "name": "Portrait selectionne une classe entiere",
+      "pass": true
+    },
+    {
+      "name": "Placement de groupe au clic garde la selection",
+      "pass": true
+    },
+    {
+      "name": "Choisir un modele prepare la formation sans bouger les troupes",
+      "pass": true
+    },
+    {
+      "name": "Bouton active le rassemblement de toute armee",
+      "pass": true
+    },
+    {
+      "name": "Les sprites marchent pendant le rassemblement avant bataille",
+      "pass": true
+    },
+    {
+      "name": "Placement libre desactive le suivi",
+      "pass": true
+    },
+    {
+      "name": "Clic sur le corps du sprite selectionne le commandant",
+      "pass": true
+    },
+    {
+      "name": "En bataille le clic sol donne une destination sans teleportation",
+      "pass": true
+    },
+    {
+      "name": "Le commandant avance vers la destination cliquee",
+      "pass": true
+    },
+    {
+      "name": "Ordre de marche collectif garde toutes les troupes selectionnees",
+      "pass": true
+    },
+    {
+      "name": "L’éditeur cadre les 100 places autour du commandant",
+      "pass": true
+    },
+    {
+      "name": "Activation du cercle autour du commandant en déploiement",
+      "pass": true
+    },
+    {
+      "name": "Tap tactile sur le sol place la selection",
+      "pass": true
+    },
+    {
+      "name": "Tap tactile sur le corps selectionne le commandant",
+      "pass": true
+    },
+    {
+      "name": "Glisser au doigt pose la troupe dans le camp",
+      "pass": true
+    },
+    {
+      "name": "Glisser au doigt sur le sol deplace la camera sans donner ordre",
+      "pass": true
+    },
+    {
+      "name": "Pincement a deux doigts ajuste le zoom",
+      "pass": true
+    },
+    {
+      "name": "Activation tactile lance la formation avant bataille",
+      "pass": true
+    },
+    {
+      "name": "Aucun debordement horizontal sur ecran tactile",
+      "pass": true
+    },
+    {
+      "name": "En bataille le commandant marche vers le point touche",
+      "pass": true
+    },
+    {
+      "name": "Sur petit ecran la vue initiale cadre toutes les troupes",
+      "pass": true
+    },
+    {
+      "name": "Aucune erreur JavaScript pendant gestes souris et tactiles",
+      "pass": true
+    }
+  ],
+  "errors": []
+}
